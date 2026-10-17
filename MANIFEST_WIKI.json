@@ -1,0 +1,143 @@
+{
+  "project": "Konstellation",
+  "edition": "2026-10-17",
+  "language": "en",
+  "translation_source": "Konstellation_Wiki_FR_2026-10-17.zip",
+  "baseline": "Konstellation_selecteur_Kristal_neutre.zip",
+  "application_version": "1.0.0-rc.2",
+  "framework_reference": "10.0.0-draft.3.2",
+  "wiki_pages": 26,
+  "validation": "71 internal wiki links resolved, balanced fenced code blocks, UTF-8 Markdown; no remote publication",
+  "files": [
+    {
+      "name": "API.md",
+      "sha256": "e8e824e1b5a6b9581a4ccdf59fa8b8b40b9315dae98caadf2a6c8614b5987351",
+      "bytes": 2086
+    },
+    {
+      "name": "Architecture.md",
+      "sha256": "71c1ff5179aa76e29afb517488b2a4bf1d5164347d871da422eb649f83cfb717",
+      "bytes": 2316
+    },
+    {
+      "name": "Configuration.md",
+      "sha256": "bbad29573809d60b4ff0c80a42f8897d8fe5e8f0e2fd7b9298dd36784992b956",
+      "bytes": 2241
+    },
+    {
+      "name": "Contracts-and-Versions.md",
+      "sha256": "9a739a563d90bb131e13cbce2f4c58d0c754db785dee018ae2d018d01719c732",
+      "bytes": 2015
+    },
+    {
+      "name": "Developing-a-Reader.md",
+      "sha256": "a83b900317609bc13fffec11a61d4fa30d94417ec07475e1c19f025b4329eaf4",
+      "bytes": 2163
+    },
+    {
+      "name": "Ecosystem-and-Responsibilities.md",
+      "sha256": "ef74482b8d8cf35314a251c65245b9fef206d98b0036a4387f300aa73f1f3a7e",
+      "bytes": 2560
+    },
+    {
+      "name": "Exploring-Knowledge.md",
+      "sha256": "a22c39be31ea7b2a5db94a5c053000542c154d9c7837d465c3985c401014e649",
+      "bytes": 2009
+    },
+    {
+      "name": "FAQ.md",
+      "sha256": "71d6887d17bed4008983f21d65aa04c84c174e07bb855f60f8e0b88a423ff37c",
+      "bytes": 1767
+    },
+    {
+      "name": "Glossary.md",
+      "sha256": "6c3cef3ea21a3d6b2b3c39913441974f222c569ecbb5f6bccb296a6961d895fc",
+      "bytes": 1867
+    },
+    {
+      "name": "History-and-Migration.md",
+      "sha256": "6c897234232e2c62adfe0b4aa5a773c02111e9eacc3895020a0f681850ef8e86",
+      "bytes": 1608
+    },
+    {
+      "name": "Home.md",
+      "sha256": "b5731ccb278220ad8d710d506c70729b815eba37f8da5583a1987cd0d98751f3",
+      "bytes": 3089
+    },
+    {
+      "name": "Kristal-Catho.md",
+      "sha256": "43c205fda1989d8b095eb4f236af129039edde2f95c25511deec6ae7c91151b4",
+      "bytes": 2372
+    },
+    {
+      "name": "Kristal-Readers.md",
+      "sha256": "0892cf525dfd44e0046aa0f474b9b21b8a41044a56522aa4404d962ceb3f377b",
+      "bytes": 2108
+    },
+    {
+      "name": "Manager-and-Discovery.md",
+      "sha256": "71b2955c96d8ce02ee4838a69200443a37e6778e8ee6174981fd32ac74a22fbb",
+      "bytes": 2857
+    },
+    {
+      "name": "Perspectives-and-Renderers.md",
+      "sha256": "2a265104174b0be61f04696827ca788ee32966eef649986c4ded75428b1193c4",
+      "bytes": 2127
+    },
+    {
+      "name": "Publishing-the-Wiki.md",
+      "sha256": "080c0bc5a8e9a9f6f12692062b6b10133763aa6f8596c34b6e50995ba7caf735",
+      "bytes": 1556
+    },
+    {
+      "name": "Quick-Start.md",
+      "sha256": "a157c1d507965c713861dcff99d6a86e347e7f32cd9ebf470fe81c11cf218ba6",
+      "bytes": 1938
+    },
+    {
+      "name": "Security-and-Privacy.md",
+      "sha256": "f3c7f7ac08f7ac97b087257ee9b86bfb7271dbfa67ba276f74580a9b7d070628",
+      "bytes": 1935
+    },
+    {
+      "name": "Selecting-a-Kristal.md",
+      "sha256": "1442e0d7ee43d0d5cab16907a94bef98cb34483222d81c03dc20c7d83362ea15",
+      "bytes": 2342
+    },
+    {
+      "name": "Sources-and-Status.md",
+      "sha256": "3679f4c62f0c972bada42af7d954574f84165ca89c6f3088720bd2ea69aeecbd",
+      "bytes": 2371
+    },
+    {
+      "name": "Testing-and-Qualification.md",
+      "sha256": "0ff2a22cb04f1e1a07673889501c8a08e8006659f53ca588e5437a086450e1ba",
+      "bytes": 1940
+    },
+    {
+      "name": "Troubleshooting.md",
+      "sha256": "1888f64baf1def80b83ff5c86ab9bb93f1213f8a596f90dc8455796e5af2a229",
+      "bytes": 3002
+    },
+    {
+      "name": "V10-Hosting.md",
+      "sha256": "7a234254028b55ca6dc72d1cf5b5e73748ab981fe88e6398d87cb8247618f1b3",
+      "bytes": 1457
+    },
+    {
+      "name": "Windows-Installation.md",
+      "sha256": "48eb64117d39d630cd7c243248993d7730ae023e4976365f744db71fc142f30d",
+      "bytes": 2177
+    },
+    {
+      "name": "_Footer.md",
+      "sha256": "ad65a5218d25fb2ac26ae8cf16b63e912943c08a6617794b9d2023ac7f3113c5",
+      "bytes": 150
+    },
+    {
+      "name": "_Sidebar.md",
+      "sha256": "5f9ee660efd103884d9daacf2c97a12ea104d3dc0a371fa62e260514a8d6b93b",
+      "bytes": 1007
+    }
+  ]
+}
