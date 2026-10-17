@@ -12,6 +12,9 @@
   Read normalization into a consumable pack
           |
           v
+  Noncanonical semantic-display labels (known French mappings)
+          |
+          v
   Query and facet engine
           |
           v
@@ -39,6 +42,7 @@ A reader can expose **relationships and facets** without gaining authority over 
 | `server/navigation/` | Profiling, planning, projection, registry |
 | `server/engine.mjs` | Queries, facets, entities, visible links |
 | `server/pack.mjs` | Pack validation against schemas |
+| `src/lib/semantic-display.mjs` | Presentation-only French labels, status text, and Astrolabe ranking helpers |
 | `contracts/` | JSON Schemas |
 | `config/` | Local reader configurations |
 | `tests/` | Unit, API, security, E2E tests |
@@ -52,6 +56,7 @@ A reader can expose **relationships and facets** without gaining authority over 
 4. **Bounded checks** on inputs, file paths, graphs, results, and projections.
 5. **Separate** discovery, reading, qualification, authorization, publication, and activation.
 6. Use **exact revisions and commitments** when making provenance or integrity claims.
+7. **Human-readable labels are not new facts:** never replace raw identifiers, epistemic status, or provenance with a translated display string.
 
 Source documents: `docs/00-decisions.md`, `docs/01-architecture.md`, `docs/04-knowledge-semantics.md`, `docs/15-adaptive-navigation.md`, `docs/19-security.md`, and `docs/adr/`.
 

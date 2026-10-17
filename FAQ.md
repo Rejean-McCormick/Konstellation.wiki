@@ -39,3 +39,19 @@ Not for the demonstrated local opening workflow. Those components cover separate
 ### Where are authoritative definitions?
 
 In the repositories' **normative schemas and documentation**, not in this introductory wiki. See [[Sources and Status|Sources-and-Status]].
+
+## Why does Konstellation display codes such as `P138`?
+
+A `P…` code is a Wikidata property identifier; it is useful for traceability but difficult to read. In the October 17 French-display patch, some **explicitly known** properties have French display names (for example, `P138` → **Nommé d’après**). Unknown codes remain unresolved and clearly labelled. Raw codes are retained for technical inspection. See [[Semantic Labels and Localization|Semantic-Labels-and-Localization]].
+
+## Does the French-display patch translate every language?
+
+No. It adds a bounded dictionary of French predicate and status labels. It does **not** machine-translate titles or implement a universal multilingual ontology. The English wiki documents the current French UI behaviour.
+
+## Why did searching for `aquin` show Joaquín?
+
+The earlier orientation search accepted substring matches inside longer words. The October 17 patch prioritizes word boundaries and stronger matches. Verify that the patch is installed and that the server was restarted; see [[Astrolabe and Search|Astrolabe-and-Search]].
+
+## Why did a facet disappear?
+
+Empty facets and the routine technical node-kind facet are hidden in normal browsing. An actively selected filter remains visible. The data and the underlying technical relations have not been removed.

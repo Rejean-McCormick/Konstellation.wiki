@@ -29,6 +29,12 @@
 
 A Kristal may support several views. There is **no requirement to produce a visually spectacular view**. Fallback lists or tables are appropriate when the data does not justify a specialized renderer.
 
+## Readable relationships and technical facets
+
+Konstellation's current French semantic-display patch changes **presentation**, not graph semantics. Known predicates such as `P138` receive readable French labels, unknown property codes remain visibly unresolved, and routine `v9:node_kind` information is de-emphasized in the constellation. Facets with no values are normally hidden unless the user has an active filter. The original relation identifier must remain available to readers inspecting provenance.
+
+These are **current heuristics**, not a guarantee that every rendered edge names a domain entity instead of a metadata property. Consult [[Semantic Labels and Localization|Semantic-Labels-and-Localization]] and [[Astrolabe and Search|Astrolabe-and-Search]].
+
 ## Security and performance constraints
 
 Renderers must be selected from the controlled registry. External `navigationHints` cannot execute JavaScript, inject an arbitrary component, or expand permissions. Projections may be truncated; respect `truncated`, `nextCursor`, and resource budgets.

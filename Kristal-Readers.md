@@ -14,6 +14,12 @@ For explicitly declared derived models, `node-edge-json/1` uses a manifest plus 
 
 “V9 state” is a legitimate technical view, but it is not an ergonomic landing page for a Catho graph with domain kinds.
 
+## Noncanonical display normalization
+
+The local reader uses `src/lib/semantic-display.mjs` to generate human-facing French labels for known predicates and selected unverified-research titles. It preserves original identifiers in relation/assertion metadata (`originalPredicate`, `upstreamRef`, and related fields) and leaves the canonical Kristal untouched. Presentation preferences may override generic labels when explicitly configured, but they do not redefine relations.
+
+Unknown Wikidata property or item codes receive an explanatory **unresolved** display string rather than an invented translation. Display normalization is **not** identity resolution, epistemic validation, or full internationalization. See [[Semantic Labels and Localization|Semantic-Labels-and-Localization]].
+
 ## Hosted v10 reader
 
 The `kristal-v10` / GitHub reader primarily targets **hosting structure**—indexes, manifests, and links—without presuming native domain concepts are available. A hosted entry does not imply activation or full semantic reading.

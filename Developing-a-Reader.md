@@ -11,7 +11,7 @@ If a workspace contains a v9 state but no known semantic representation, Konstel
 3. Validate paths, bytes, file sizes, hashes, and resource limits at read time.
 4. Adapt data to the Konstellation pack format and validate against `contracts/` **without weakening schemas**.
 5. Expose readable domain kinds plus advisory `preferredKind` and `featuredKinds`; retain access to technical views.
-6. Preserve relationships and statuses without turning candidate claims into established facts.
+6. Preserve relationships and statuses without turning candidate claims into established facts. For human-readable UI output, prefer **explicitly registered localized labels**; preserve raw identifiers and show an honest unresolved label when none is available.
 7. Add fixtures, access-control tests, regression tests, Kristal-switching tests, and frontend checks.
 8. Document what was **actually tested** and what is not yet qualified.
 
@@ -24,6 +24,8 @@ Catho's graph had 13 node families. Schema `relation-registry/0.2` allows a maxi
 - `server/integrations/kristal-local-v10.mjs`
 - `server/integrations/local-catalog.mjs`
 - `server/integrations/kristal.mjs`
+- `src/lib/semantic-display.mjs`
+- `tests/semantic-display.test.mjs`
 - `server/pack.mjs`
 - `contracts/relation-registry.schema.json`
 - `tests/neutral-local-catalog.test.mjs` and local reader tests
@@ -31,4 +33,4 @@ Catho's graph had 13 node families. Schema `relation-registry/0.2` allows a maxi
 
 ## Do not exceed the reader's mandate
 
-A reader does not issue C1 qualification, make C2 decisions, invent State Commitments, or publish anything. A projection is **always derived** and must preserve epistemic status conservatively.
+A reader does not issue C1 qualification, make C2 decisions, invent State Commitments, or publish anything. A projection is **always derived** and must preserve epistemic status conservatively. Replacing `P138` by a French display label is **not** a conversion of the underlying Wikidata statement or evidence. Do not synthesize natural-language truth statements from unknown predicates.

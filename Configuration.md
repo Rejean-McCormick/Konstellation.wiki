@@ -15,6 +15,8 @@ Minimal example, without a Kristal-specific recipe:
 - `directory` is a **parent directory**, not the path to one Kristal.
 - `readModels` is an optional dictionary of read recipes keyed by **subdirectory name**.
 - `presentation.kindLabels`, `predicateLabels`, `preferredKind`, and `featuredKinds` are **noncanonical UI preferences**. They do not establish identity, membership, or validation.
+- The current French relation-name fallback comes from `src/lib/semantic-display.mjs`. An explicit, independently meaningful configured label can take precedence. Neither mechanism changes original relation IDs or source commitments.
+- **No general locale selector or automatic translation pipeline is implied** by the October 17 patch. Names of works in the source language may remain untranslated.
 - `node-edge-json/1` model paths are relative to the selected workspace.
 
 The legacy `config/active-reader.json` configures Catho **directly**. It is **not** the configuration used by the neutral `Konstellation.cmd` launcher.

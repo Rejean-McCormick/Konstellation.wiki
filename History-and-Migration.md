@@ -28,3 +28,9 @@ After:  Konstellation.cmd → My Kristals → Explorer
 These were successive changes: **use a recent full snapshot**, or apply fixes in the documented order. Do not blindly stack older patches onto a newer repository.
 
 See [[Quick Start|Quick-Start]] and [[Testing and Qualification|Testing-and-Qualification]].
+
+## October 17, 2026 — French semantic-display iteration
+
+The `znapshot_Konstellation_10171209.zip` baseline received a **presentation-only** patch (`Konstellation_lecteur_v10_presentation_FR_2026-10-17.zip`). It introduced a bounded French predicate/status dictionary, clearer display of unverified hypotheses, word-aware Astrolabe ranking, diversification of identical visible titles, filtering of empty/technical facets, and less prominence for `v9:node_kind` in constellations. The v9 state and Catho corpus were not rewritten.
+
+See [[Semantic Labels and Localization|Semantic-Labels-and-Localization]] and [[Testing and Qualification|Testing-and-Qualification]] for implemented scope and test limits.

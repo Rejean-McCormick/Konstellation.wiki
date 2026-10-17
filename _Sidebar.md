@@ -5,6 +5,8 @@
 - [[Windows Installation|Windows-Installation]]
 - [[Select a Kristal|Selecting-a-Kristal]]
 - [[Explore|Exploring-Knowledge]]
+- [[Astrolabe and Search|Astrolabe-and-Search]]
+- [[Semantic Labels and Localization|Semantic-Labels-and-Localization]]
 - [[Kristal Catho|Kristal-Catho]]
 - [[FAQ|FAQ]]
 - [[Troubleshooting|Troubleshooting]]

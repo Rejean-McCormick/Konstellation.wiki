@@ -47,3 +47,21 @@ Read the first error after `Starting Konstellation`. Check the Node version (min
 ## How to provide a useful bug report
 
 Include the **launcher name**, **patch version**, **first error lines**, and the result of `GET /api/health` if the server starts. **Redact** sensitive private paths, tokens, and confidential data before sharing.
+
+## Raw codes, English statuses, or cryptic facets remain visible
+
+Confirm that the **October 17 semantic-display patch** has been applied to the active Konstellation installation, then stop and restart `Konstellation.cmd` so its Astro assets are rebuilt. Check the actual files `src/lib/semantic-display.mjs`, `src/components/Astrolabe.svelte`, and `server/integrations/kristal-local-v10.mjs`.
+
+- **`P138`** should appear as **« Nommé d’après »** in supported relation views.
+- **`not_evaluated`** and **`unspecified`** should display **« Non évalué »** and **« Non précisé »** in the updated inspector.
+- An **unknown `P…` or `Q…` code** should receive an unresolved label, not an invented meaning.
+- Some technical details remain intentionally inspectable in provenance panels.
+- Facets without values and routine `v9:node_kind` filters should be hidden unless already applied.
+
+These checks apply to the specified **French semantic-display patch**; older snapshots and other reader surfaces may not show the same presentation.
+
+## Astrolabe returns unrelated word fragments
+
+Test `aquin` against names including **Thomas d’Aquin** and **Joaquín**. If Joaquín still matches by suffix alone, an old frontend or old reader build is probably active. Clear stale browser content and restart before investigating new data issues. This patch does not promise full fuzzy matching, translation of all titles, or universal identity deduplication.
+
+See [[Semantic Labels and Localization|Semantic-Labels-and-Localization]] and [[Astrolabe and Search|Astrolabe-and-Search]].

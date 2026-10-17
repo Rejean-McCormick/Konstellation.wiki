@@ -35,3 +35,13 @@
 **v9 / v10** — v9 semantic-state model retained by the proposed v10 hosted-network architecture.
 
 See the repository glossary `docs/26-glossary.md` and Framework glossary `docs/22_GLOSSARY.md`.
+
+**Display label** — human-readable UI name for a source identifier or predicate; it does not alter the identifier or assertion.
+
+**Wikidata property ID** — a technical `P…` identifier (such as `P138`), which may have an explicitly registered display label.
+
+**Unresolved identifier** — a `P…` or `Q…` code for which the current local presentation dictionary lacks a grounded label; it remains visible instead of receiving an invented meaning.
+
+**Semantic display layer** — the current noncanonical French presentation helpers in `src/lib/semantic-display.mjs`; **not** a universal translation or verification engine.
+
+See [[Semantic Labels and Localization|Semantic-Labels-and-Localization]] and [[Astrolabe and Search|Astrolabe-and-Search]].
