@@ -1,23 +1,25 @@
 {
   "project": "Konstellation",
-  "edition": "2026-10-17-semantic-display",
+  "edition": "2026-10-27-source-alignment",
   "language": "en",
-  "translation_source": "Konstellation_Wiki_FR_2026-10-17.zip",
-  "baseline": "Konstellation_lecteur_v10_presentation_FR_2026-10-17.zip",
+  "source_snapshot": "Konstellation_Code_snapshot(4).zip",
+  "wiki_baseline": "KOA_DOCS.zip:repos/Konstellation/wiki/voisin-Konstellation.wiki/",
   "application_version": "1.0.0-rc.2",
-  "framework_reference": "10.0.0-draft.3.2",
-  "wiki_pages": 28,
-  "validation": "UTF-8, internal GitHub wiki links, balanced Markdown code fences and all file SHA-256 hashes verified; full Windows/Playwright app qualification not run for the wiki update",
+  "framework_v10_reader_reference": "10.0.0-draft.3.2",
+  "framework_v11_preview_reference": "11.0.0-draft.4",
+  "integration_pack_v11_preview_reference": "0.3.0-alpha.1",
+  "wiki_pages": 29,
+  "status": "Local documentation update only. No GitHub publication, release qualification, or external Framework/Pack re-verification claimed.",
   "files": [
     {
       "name": "API.md",
-      "sha256": "e8e824e1b5a6b9581a4ccdf59fa8b8b40b9315dae98caadf2a6c8614b5987351",
-      "bytes": 2086
+      "sha256": "8bcb8230d390f970e4f2af86f643f1b2e1f5e84f54cf6db1999d9c874b99df79",
+      "bytes": 2873
     },
     {
       "name": "Architecture.md",
-      "sha256": "59f936a8578fd1030aff78c39d337064825ad3a52c09aee8d31dc0280fe332e8",
-      "bytes": 2661
+      "sha256": "2343dbb07fb54e3250ef9ec6ed887eedcd2f43b0d1b21ab2fec7d103de67a53b",
+      "bytes": 3253
     },
     {
       "name": "Astrolabe-and-Search.md",
@@ -26,13 +28,13 @@
     },
     {
       "name": "Configuration.md",
-      "sha256": "ee1841f485d5e06b938c3a3088c8af82411bf73649a75d5029ee7f74ed6650e4",
-      "bytes": 2641
+      "sha256": "8c3c78314ead91b7b90e61ac6476e5d664a0c5ae9b47def877b20d7ed3726ba1",
+      "bytes": 3450
     },
     {
       "name": "Contracts-and-Versions.md",
-      "sha256": "9a739a563d90bb131e13cbce2f4c58d0c754db785dee018ae2d018d01719c732",
-      "bytes": 2015
+      "sha256": "89027a8e7e2cf2f54e9c39f8606b20588e70424c104571e63031fcb565cf7fc6",
+      "bytes": 2973
     },
     {
       "name": "Developing-a-Reader.md",
@@ -51,23 +53,23 @@
     },
     {
       "name": "FAQ.md",
-      "sha256": "a90e9904e3d20d240cf39030352423a91729e29124195ef9a4c3b819aeb69d57",
-      "bytes": 3094
+      "sha256": "640998a55c007beb1b9ad106bf2ea5eb49df552916d6e241c2592badecbed173",
+      "bytes": 3831
     },
     {
       "name": "Glossary.md",
-      "sha256": "09715c8bd8f2d32ea6f7f74b97833e3cfdd698190d2481717a2e8c71421078bb",
-      "bytes": 2625
+      "sha256": "a0784843b3c8fbef50a2a649df9a1af1438462e8cc407e738ed8f4a083138981",
+      "bytes": 3195
     },
     {
       "name": "History-and-Migration.md",
-      "sha256": "e85dfe3e359eb498a25c9dbd1d1a006f2c5c2b0b94279438a22ba70c06696cbb",
-      "bytes": 2316
+      "sha256": "a08e0dbb2448e1429141aaed88a75be6bc546ac6f1106496d6e92e9dc48cec4e",
+      "bytes": 2942
     },
     {
       "name": "Home.md",
-      "sha256": "c3b53cc06a46c9d38895347e31b56093c7e62edc91b300d56499b9bee4a367e8",
-      "bytes": 4087
+      "sha256": "27b94e9336faaf6808d0193cb8d948336ce254eedd6a30b7c5b7df78959cc0c1",
+      "bytes": 3834
     },
     {
       "name": "Kristal-Catho.md",
@@ -76,8 +78,13 @@
     },
     {
       "name": "Kristal-Readers.md",
-      "sha256": "6490f45b8e41291dd0cc9bebd42d622c330fa9a3a8b86bafd2e26bc22879bd18",
-      "bytes": 2897
+      "sha256": "8e89004f6920d6041b591755f127a9ead9da016bdd94361e5cde59674cd97537",
+      "bytes": 3500
+    },
+    {
+      "name": "Local-V11-Reader.md",
+      "sha256": "3eda4eb03e7f7aa2dbbb624868e64c30f21d488d4786189c12ea01db7fda41df",
+      "bytes": 4393
     },
     {
       "name": "Manager-and-Discovery.md",
@@ -96,13 +103,13 @@
     },
     {
       "name": "Quick-Start.md",
-      "sha256": "a157c1d507965c713861dcff99d6a86e347e7f32cd9ebf470fe81c11cf218ba6",
-      "bytes": 1938
+      "sha256": "7bd4efa3b8583ef312919ecd1e40388b49aebbde5894035395e1eecca178a768",
+      "bytes": 2560
     },
     {
       "name": "Security-and-Privacy.md",
-      "sha256": "f3c7f7ac08f7ac97b087257ee9b86bfb7271dbfa67ba276f74580a9b7d070628",
-      "bytes": 1935
+      "sha256": "b4811f7c054d4b837394adeab348a6b45306e5caa3de1f60231c3830c90a3ff4",
+      "bytes": 2462
     },
     {
       "name": "Selecting-a-Kristal.md",
@@ -116,18 +123,18 @@
     },
     {
       "name": "Sources-and-Status.md",
-      "sha256": "dcad4aeb1b76f521d5c98a3f2c58b8ac33a945640dd9b7ced3c140c393af027e",
-      "bytes": 3215
+      "sha256": "636bf6a2e1c62f6cc8bbfd15bb7b65839207e70043549577ca8fdbd5ceb78ea1",
+      "bytes": 3380
     },
     {
       "name": "Testing-and-Qualification.md",
-      "sha256": "8a58f4abf2903af598f3be80b0a758e745f75e5c2cf0ea339a50524731047502",
-      "bytes": 2953
+      "sha256": "52838efaff3475683a7e0885f132db50f731b535c4ce2674abc00f587c8776a1",
+      "bytes": 4002
     },
     {
       "name": "Troubleshooting.md",
-      "sha256": "8faa6a157d8a2b0140caf86c310aa9296ef38c53ab9fa073aed12168afa3ab6a",
-      "bytes": 4591
+      "sha256": "d98273f08573b41a972edd99ccabf09c447c5c3f7bad9252907bbaaaa2623bf1",
+      "bytes": 5543
     },
     {
       "name": "V10-Hosting.md",
@@ -136,21 +143,18 @@
     },
     {
       "name": "Windows-Installation.md",
-      "sha256": "48eb64117d39d630cd7c243248993d7730ae023e4976365f744db71fc142f30d",
-      "bytes": 2177
+      "sha256": "3d228a91587b0383a856fd6482a8913fff023985125088bb76940dad52d2b954",
+      "bytes": 2894
     },
     {
       "name": "_Footer.md",
-      "sha256": "b7a25263428e8fa798bd798dd317b02aa4f462b22692da990d1801f76dd9da25",
-      "bytes": 180
+      "sha256": "5046f974214ff37f8d60ce0caf7d3b9a5cff7e320a464e9050bccdcf4dcabdf3",
+      "bytes": 177
     },
     {
       "name": "_Sidebar.md",
-      "sha256": "81d1a9cafa01a44c4e4578e390c9ba61a38e53d3fbc885149c51dcb494689bcf",
-      "bytes": 1127
+      "sha256": "4e5ca0cf3be13daae9712e475480603c75a1e568f80f2fba6464117ad3a682da",
+      "bytes": 1178
     }
-  ],
-  "source_archive": "Konstellation.wiki.zip",
-  "semantic_display_source": "znapshot_Konstellation_10171209.zip",
-  "scope": "English GitHub wiki updated for the October 17 experimental French semantic-display patch; wiki-only update"
+  ]
 }

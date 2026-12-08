@@ -40,6 +40,14 @@ The Manager preview is optional and may be disabled. The **neutral selector work
 
 Kompiler is unconfigured or unreachable. This service is optional for basic local navigation.
 
+## `/v11` or `/api/v11/catalog` returns 404
+
+The Framework v11 reader is disabled unless `KONSTELLATION_V11_CONFIG` points to an explicitly configured local-only private JSON file. It requires exact pinned Framework/Integration Pack sources and allowed dataset IDs/locales. Check that `KONSTELLATION_DEPLOYMENT_PROFILE=local`, the local principal matches the `principals` allowlist, and the requested dataset ID is declared. A disallowed principal may receive `403`. The v11 reader is **not** enabled by `config/local-catalog.json` alone. See [[Framework v11 local reader|Local-V11-Reader]].
+
+## `npm ci` fails with a missing lockfile
+
+The supplied source snapshot contains no `package-lock.json`. Recover the **matching committed, verified** lockfile from the qualified repository revision; don't invent a file and treat the build as reproducible. `Konstellation.cmd` may run `npm install` as a development convenience, which is a separate workflow.
+
 ## The console exits / port 4321 is busy
 
 Read the first error after `Starting Konstellation`. Check the Node version (minimum 24.15), `package.json`, backend configuration, `npm run build`, and whether another instance is using port 4321. The launcher attempts to stop a prior process **identified as Konstellation**, without indiscriminately terminating other applications.
@@ -65,3 +73,21 @@ These checks apply to the specified **French semantic-display patch**; older sna
 Test `aquin` against names including **Thomas d’Aquin** and **Joaquín**. If Joaquín still matches by suffix alone, an old frontend or old reader build is probably active. Clear stale browser content and restart before investigating new data issues. This patch does not promise full fuzzy matching, translation of all titles, or universal identity deduplication.
 
 See [[Semantic Labels and Localization|Semantic-Labels-and-Localization]] and [[Astrolabe and Search|Astrolabe-and-Search]].
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Scoped UI diagnostic, not blanket qualification.
+
+### Konstellation — Correctif groupé D17 (20 novembre 2026)
+
+Le ZIP utilisateur `KONSTELLATION_DIAG_RESULTATS_20261120-121438.zip` confirme **16 niveaux**, dont D17 FAIL ; D12 et N06 WARN ; D13 BLOCKED ; D19 SKIP. 11 niveaux PASS.
+
+### Cause des échecs
+
+- Vitest : les trois configurations `visual-semantics`, `visual-attributes` et `visual-hierarchy-reviews` utilisaient des URL construites à partir de `import.meta.url`, parfois virtuelle dans Vitest. Les configurations sont dorénavant lues exclusivement sous `ROOT/config`, où `ROOT` est le répertoire serveur canonique. Le serveur garde son test d’entrée directe mais refuse de convertir une URL non `file:` en chemin.
+- Playwright : le fixture de démarrage attendait une ancienne phrase d’accueil. Il attend désormais `Explorez la structure des connaissances`, mais valide toujours les résultats, l’absence d’alertes et les API.
+- Les réponses **explicitement désactivées** de `/api/fleet` (404) et `/api/kompiler/capabilities` (503) ne constituent pas un échec de disponibilité. Le fixture les autorise uniquement si chemin, statut et message attendu concordent. Les autres erreurs restent signalées.
+- Trois avertissements Svelte A11y : état sélectionné de `treeitem`, gestion de la touche Escape sur fenêtre et conteneur de dialogue générique.
+- `/brand-logo.svg` était demandé mais absent du snapshot consulté. Ajout d’un SVG local neutre et autonome.
+
+Source du dépôt : `docs/51-diagnostic-correctif-ui-d17.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

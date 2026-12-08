@@ -1,5 +1,15 @@
 # My Kristals — Choose What to Open
 
+## Reader selection workflow (source FR)
+
+> Source: `docs/52-lecture-utilisateur-et-audit.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Utilisation
+
+Dans Mes Kristals, rechercher un nom, choisir une carte puis ouvrir le lecteur. Les informations de provenance du catalogue, les références et les filtres techniques sont disponibles sur demande. La disponibilité signifie qu'un lecteur est configuré, pas que son contenu canonique est entièrement accessible, qualifié ou publié.
+
+Lorsque la perspective expose uniquement les états ou artefacts du lecteur local v10, Konstellation affiche une explication et propose **Examiner la structure technique**. Cette perspective reste accessible, mais ne propose plus Koreograph. Pour un lecteur mixte, les perspectives de connaissances sont préférées à l'ouverture; les perspectives techniques restent dans un groupe séparé. Le lecteur d'hébergement GitHub v10 est explicitement technique. Aucune classification n'est déduite du nom d'un domaine, d'une URN ou d'un texte libre. Les autres vues conservent leurs garanties de provenance et leurs limites.
+
 ## Neutral landing page
 
 Konstellation starts with no active Kristal. **My Kristals** is the entry point. The client requests `GET /api/kristals`, explicitly selects an available reader, and requests a new `bootstrap` for the chosen Kristal.

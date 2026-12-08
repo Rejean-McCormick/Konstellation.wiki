@@ -45,3 +45,9 @@ See the repository glossary `docs/26-glossary.md` and Framework glossary `docs/2
 **Semantic display layer** — the current noncanonical French presentation helpers in `src/lib/semantic-display.mjs`; **not** a universal translation or verification engine.
 
 See [[Semantic Labels and Localization|Semantic-Labels-and-Localization]] and [[Astrolabe and Search|Astrolabe-and-Search]].
+
+**Framework v11 local preview** — separate, opt-in `/v11` route using the external exact-pinned Framework `11.0.0-draft.4` and Integration Pack `0.3.0-alpha.1`; not a conversion of the v10 reader or a publication mechanism.
+
+**KQ / KP / KA / KS** — v11 entity, property, assertion and source references respectively. External Wikidata Q/P mappings remain distinct and do not replace these IDs.
+
+**Lexical status (`direct`, `fallback`, `missing`)** — the pinned v11 dictionary result; `missing` means no label has been fabricated. Not a semantic validation state.

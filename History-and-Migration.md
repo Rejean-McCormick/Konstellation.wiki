@@ -34,3 +34,7 @@ See [[Quick Start|Quick-Start]] and [[Testing and Qualification|Testing-and-Qual
 The `znapshot_Konstellation_10171209.zip` baseline received a **presentation-only** patch (`Konstellation_lecteur_v10_presentation_FR_2026-10-17.zip`). It introduced a bounded French predicate/status dictionary, clearer display of unverified hypotheses, word-aware Astrolabe ranking, diversification of identical visible titles, filtering of empty/technical facets, and less prominence for `v9:node_kind` in constellations. The v9 state and Catho corpus were not rewritten.
 
 See [[Semantic Labels and Localization|Semantic-Labels-and-Localization]] and [[Testing and Qualification|Testing-and-Qualification]] for implemented scope and test limits.
+
+## October 27, 2026 — isolated Framework v11 preview
+
+The `1.0.0-rc.2` source snapshot adds a **separate** `/v11` Astro/Svelte page, `server/integrations/kristal-v11.mjs` and `kristal-v11-envelope.mjs`, and three opt-in `/api/v11/*` endpoints. This preview consumes a strictly pinned external Framework `11.0.0-draft.4` through Integration Pack `0.3.0-alpha.1`; it does not change or convert the existing v6/v10 readers. The documented security profile is local-only, whole-dataset principal allowlisting, without per-assertion Reader Policy. It is not a final release; see [[Framework v11 Local Reader|Local-V11-Reader]].

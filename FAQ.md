@@ -12,9 +12,9 @@ Because the active Kristal should be chosen **inside the application**, not thro
 
 The catalog can detect certain compatible workspaces. The generic reader may show their **v9 structure**, but not every domain artifact has a complete semantic decoder yet.
 
-### Why does “v9” appear if the Framework is at v10?
+### Why do v9, v10 and v11 coexist?
 
-**v9 defines the semantic state**; the v10 draft preserves it and adds a hosted-network architecture.
+The v9 semantic-state contract and v10 hosting contract remain versioned foundations. The current proposed Framework v11 `11.0.0-draft.4` adds strict native identities and separate lexical catalogs without rewriting historical state commitments. A reader must use the declared profile, not infer a migration from a label.
 
 ### Does Manager decide whether a Kristal is true?
 
@@ -55,3 +55,11 @@ The earlier orientation search accepted substring matches inside longer words. T
 ## Why did a facet disappear?
 
 Empty facets and the routine technical node-kind facet are hidden in normal browsing. An actively selected filter remains visible. The data and the underlying technical relations have not been removed.
+
+## Does Framework v11 replace the existing v10 reader?
+
+No. `1.0.0-rc.2` retains the separate optional `/v11` surface and now also supports explicitly configured C1 private native exploration in the main interface, including paged MESH. Both use the pinned external reader path, not an implicit conversion of v6/v10 states. The v11 local allowlist is not the v6/v10 Reader Policy. See [C1 private explorer](C1-Private-V11-Explorer) and [API](API).
+
+## Why does `npm ci` fail on the source snapshot?
+
+The snapshot lacks `package-lock.json`. Restore the **matching committed lockfile** from the corresponding repository revision before running `npm ci`; the launcher may run `npm install` for development, but a generated lockfile is not a verified release artifact.

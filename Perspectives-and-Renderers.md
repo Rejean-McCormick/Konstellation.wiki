@@ -40,3 +40,17 @@ These are **current heuristics**, not a guarantee that every rendered edge names
 Renderers must be selected from the controlled registry. External `navigationHints` cannot execute JavaScript, inject an arbitrary component, or expand permissions. Projections may be truncated; respect `truncated`, `nextCursor`, and resource budgets.
 
 Detailed sources: `docs/03-navigation.md`, `docs/15-adaptive-navigation.md`, `docs/17-renderer-registry.md`, `contracts/navigation-plan.schema.json`, `contracts/navigation-projection.schema.json`.
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+K11 scoped evidence, not universal accessibility certification.
+
+### K11 — Intégration transversale aux vues adaptatives
+
+`SemanticAuditView.svelte` est monté **une seule fois** dans `AdaptiveProjectionView.svelte`, qui distribue les projections vers les dix familles spécialisées : chronologie, arbre, DAG, parcours, rétroaction causale, matrice, flux d'état, traçabilité, multiscale et spatial. Aucun renderer ne fabrique son propre statut de qualification.
+
+L'affichage présente un intitulé textuel accessible, un statut lisible, le caractère partiel ou refusé, la portée de la règle et les références exactes des assertions déjà visibles. Une version accessible en texte reste disponible indépendamment des couleurs et coordonnées. Les trois autres modes génériques d'exploration ne reçoivent pas artificiellement de nouveau renderer sémantique; ils conservent leur comportement neutre.
+
+**La vérification manuelle navigateur** doit contrôler la navigation clavier, les lecteurs d'écran, le zoom, les contextes restreints, les langues, la troncature, le contraste et le fallback tabulaire. `npm run build` ne remplace pas cette validation visuelle et accessible.
+
+Source du dépôt : `docs/48-k11-rendus-accessibles.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

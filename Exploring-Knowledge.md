@@ -1,5 +1,15 @@
 # Exploring Knowledge
 
+## Native v11 navigation: context before reference
+
+For private C1, discover available datasets through `GET /api/kristals`, select an allowed locale, then obtain `GET /api/bootstrap` with `X-Konstellation-Kristal: <dataset>:<locale>`. A focus is a native entity ID observed in that context, not a Wikidata QID.
+
+To move to another Kristal, request `POST /api/c1/reference-targets` with the current native ID and context. Choose a declared candidate or accepted mapping. Bootstrap the destination independently, call `POST /api/c1/reference`, and compare dataset, namespace, graph, local ID, external ID, mapping ID/status and relation before reading `POST /api/constellation`. `identity_equivalence=false` and `publication_authorized=false` remain mandatory. A stale 409 means bootstrap again; a 403 must not be bypassed.
+
+For large MESH inventories, search with `/api/c1/mesh/search`, then paginate neighborhoods with `/api/constellation` and `meshOffset`. Visible neighbor counts do not describe total corpus size. Global filters and Koreograph for MESH remain unavailable in the local guide. Display fallback-language provenance even for truncated labels; retain the referent when no term exists.
+
+**Source basis (7 December snapshot):** `Konstellation/docs/ai/USAGE_C1.md`; `Konstellation/server/index.mjs`; `Konstellation/tests/c1-mesh-explorer-engine.test.mjs`. Source inspection only; no fresh test run.
+
 ## Inside Explorer
 
 Once a Kristal is opened, Konstellation displays a **perspective** (entity type), facets, a list or another suitable representation, and available relationships. The same Kristal may support multiple ways of viewing a selection.

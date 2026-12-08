@@ -1,5 +1,7 @@
 # Semantic Labels and Localization
 
+> **December 7, 2026 update:** December 7: 1.0.0-rc.2 now supports private native v11 exploration in the historical main UI, paged MESH and declared cross-Kristal references. No final/public qualification. See [C1 Private V11 Explorer](C1-Private-V11-Explorer). Dated evidence below retains its original scope.
+
 > **Readably presented does not mean semantically verified.** This page documents the October 17, 2026 **French-display patch** to Konstellation; it is written in English to match this wiki.
 
 ## Why the display layer exists
@@ -44,3 +46,11 @@ A trustworthy longer-term approach would rely on **versioned, source-backed loca
 The October 17 test report records **15/15 targeted tests passing**. In Catho, 4,527 entities and 13,217 assertions were preserved, and two observed `P138` edges displayed **« Nommé d’après »**. These checks do **not** establish historical truth, completeness of translations, full Windows UI qualification, or semantic identity equivalence.
 
 See [[Astrolabe and Search|Astrolabe-and-Search]], [[Kristal Catho|Kristal-Catho]], [[Architecture|Architecture]], and [[Testing and Qualification|Testing-and-Qualification]].
+
+## December 8 — UI locale and KU3 incoming navigation
+
+The main Explorer now chooses a supported UI locale in this order: explicit `ui` URL parameter, saved preference, browser language list, browser language, then English. Tags are normalized and may fall back to a supported base language. The C1 profile uses its own allowed locales. Initial selection is not persisted as an explicit user choice; deliberate selection updates the saved preference and existing `ui` URL parameter (and `ku3_locale` for private C1).
+
+A KU3 incoming target is accepted for navigation only in the private C1 profile on loopback, with an available dataset, a syntactically valid KQ, a 64-hex graph digest and a supported `ku3_locale`. An explicit supported `ui` overrides that display preference. The authenticated reader still validates the target; UI preferences do not admit a lexical layer, establish identity or bypass authorization. No browser or cross-reader runtime test was executed for this V11.1 update.
+
+Source: `src/components/Explorer.svelte`.

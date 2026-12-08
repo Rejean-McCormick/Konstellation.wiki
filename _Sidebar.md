@@ -11,6 +11,8 @@
 - [[FAQ|FAQ]]
 - [[Troubleshooting|Troubleshooting]]
 
+- [[Framework v11 Local Reader|Local-V11-Reader]]
+
 **Architecture and contracts**
 
 - [[Architecture|Architecture]]
@@ -32,3 +34,10 @@
 - [[Glossary|Glossary]]
 - [[Sources and Status|Sources-and-Status]]
 - [[Publishing the Wiki|Publishing-the-Wiki]]
+
+**December 2026 updates**
+
+- [C1 Private V11 Explorer](C1-Private-V11-Explorer)
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
+- [Contract shapes in the snapshot](Snapshot-Contract-Reference)

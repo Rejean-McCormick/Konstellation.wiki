@@ -1,58 +1,56 @@
 # Konstellation — Working Wiki
 
-> **Navigate knowledge in Kristals without changing its meaning.**
+> **December 7, 2026 snapshot update.** December 7: 1.0.0-rc.2 now supports private native v11 exploration in the historical main UI, paged MESH and declared cross-Kristal references. No final/public qualification.
 
-Konstellation is an **adaptive, domain-independent knowledge explorer**. It reads surfaces it is authorized to access, applies reader policies, proposes relevant perspectives, and turns results into visual navigation paths. A view displayed in Konstellation **does not add canonical truth** to a Kristal.
+- [C1 Private V11 Explorer](C1-Private-V11-Explorer)
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
+> **Explore authorized Kristal knowledge without changing its canon.**
+
+**Historical baseline: October 27, 2026; private C1 update: December 7, 2026.** Konstellation is `1.0.0-rc.2`. Final `1.0.0` has **not** passed the required release gates. This wiki describes the actual source snapshot and its **optional experimental** readers, not a validated GitHub release or a live Windows installation.
+
+## Architecture reading path
+
+[Architecture](Architecture) · [Exploring knowledge](Exploring-Knowledge) · [Security and privacy](Security-and-Privacy)
+
+## Choose your reading path
+
+| Path | What it reads | Status and boundaries |
+| --- | --- | --- |
+| **[[My Kristals|Selecting-a-Kristal]]** → **[[Explorer|Exploring-Knowledge]]** | Authorized local workspaces via `kristal-local-catalog-v10`, underlying v9 semantic states, optionally declared derived graphs | Neutral Windows launcher; experimental local reader, not canonical publication |
+| **[[Framework v11 local preview|Local-V11-Reader]]** (`/v11`) | Exact-pinned Framework `11.0.0-draft.4` + Integration Pack `0.3.0-alpha.1` derived view | **Separate opt-in**, local-only, dataset-level allowlist; no v6/v10 conversion or per-assertion ACL |
+| **[[Hosted v10|V10-Hosting]]** | Hosted network/index structure | Hosting discovery is not automatically semantic reading or activation |
 
 ## Start here
 
-- **[[Quick Start|Quick-Start]]** — install and launch Konstellation on Windows.
-- **[[Select a Kristal|Selecting-a-Kristal]]** — understand the neutral **My Kristals** landing page.
-- **[[Explore Knowledge|Exploring-Knowledge]]** — perspectives, Astrolabe, facets, relationships, and projections.
-- **[[Semantic Labels and Localization|Semantic-Labels-and-Localization]]** — read technical properties, Wikidata IDs, statuses, and provenance in the user-facing French display.
-- **[[Astrolabe and Search|Astrolabe-and-Search]]** — orientation matching, ranking, and search limitations.
-- **[[Example: Kristal Catho|Kristal-Catho]]** — open Catho without moving it.
-- **[[Troubleshooting|Troubleshooting]]** — common startup and integration errors.
+- [[Quick Start|Quick-Start]] and [[Windows Installation|Windows-Installation]] — launch and select a local Kristal.
+- [[Framework v11 Local Reader|Local-V11-Reader]] — enable `/v11` securely, verify pins and inspect API behavior.
+- [[Explore Knowledge|Exploring-Knowledge]] — facets, perspectives, projections, provenance.
+- [[Astrolabe and Search|Astrolabe-and-Search]] — orientation search and limitations.
+- [[Semantic Labels and Localization|Semantic-Labels-and-Localization]] — bounded French display mappings for the traditional reader.
+- [[Kristal Catho|Kristal-Catho]] — example workspace, without moving its canonical files.
+- [[Troubleshooting|Troubleshooting]] — common errors and missing prerequisites.
 
-## How it works
+## Release and source status
 
-```text
-Konstellation.cmd
-  → config/local-catalog.json
-  → My Kristals (explicit selection)
-  → compatible reader and read-time checks
-  → Reader Policy / QuerySpec / Lens
-  → NavigationPlan → projection → renderer
-  → exploration, relationships, and provenance
-```
-
-Kristal directories **are not moved**. The local catalog discovers immediate subdirectories containing `kristal.workspace.json`. Opening a Kristal is **not** the same as qualifying or publishing it.
-
-## Project status — October 17, 2026
-
-| Item | Documented status |
+| Component | Documented state |
 | --- | --- |
-| Application | `1.0.0-rc.2` in the examined snapshot |
-| Neutral landing page and local catalog | Functional prototype in the neutral-selector archive |
-| Local Kristal v10 reader | **Experimental**: reads v9 semantic states; optionally supports derived projections |
-| Reference Framework | `10.0.0-draft.3.2`, a **proposed standard**, not finalized |
-| Manager | Advisory alpha.14 integration / candidate contracts |
-| Daat and Interaction Kernel | No changes needed for the local selector |
-| French semantic display | **Experimental patch (October 17)**: explicit predicate labels, readable status text, filtered technical facets, and reduced search false positives |
-| Search and visual presentation | Word-aware Astrolabe and less-prominent `v9:node_kind` metadata; not a universal translator or ontology reasoner |
-| Release 1.0 qualification | **Not achieved**: full Windows build and E2E still need qualification |
+| Konstellation | `1.0.0-rc.2`, as declared by `package.json` |
+| Traditional local reader | v9 state in proposed Framework v10 `10.0.0-draft.3.2`; neutral selector uses `config/local-catalog.json` |
+| Framework v11 preview | Implemented in source and tested in a dated validation report; isolated `/v11`, exact external pins, **local-only and opt-in** |
+| Manager/Discovery | Operational assistance and bounded, authorized inventory display; never a permission or semantic certificate |
+| French semantic display | Scoped October 17 label/search presentation improvements; not a universal translation service |
+| Final `1.0.0` qualification | **Not achieved**; supported Node toolchain, matching committed lockfile, full build/Playwright and release gates remain prerequisites |
 
-This wiki describes the **October 16 neutral-selector baseline plus the October 17 semantic-display patch** (`Konstellation_lecteur_v10_presentation_FR_2026-10-17.zip`). It does not claim the GitHub repository or the user's Windows installation has been updated. The UI improvements are currently **French-specific display mappings**, although this wiki is in English.
+**No `package-lock.json` is present in the supplied Konstellation source ZIP.** Release-oriented `npm ci` instructions require restoring the *matching committed* file first. The Windows launcher may use `npm install` for first-time development setup; this is not evidence of a reproducible release build.
 
-## Browse the guides
+## Browse the wiki
 
-| Use | Understand | Develop / operate |
+| Learn | Configure | Verify |
 | --- | --- | --- |
-| [[Quick Start|Quick-Start]] | [[Architecture|Architecture]] | [[Configuration|Configuration]] |
-| [[Select a Kristal|Selecting-a-Kristal]] | [[Contracts and Versions|Contracts-and-Versions]] | [[API|API]] |
-| [[Explore|Exploring-Knowledge]] | [[Manager and Discovery|Manager-and-Discovery]] | [[Develop a Reader|Developing-a-Reader]] |
-| [[Semantic Labels|Semantic-Labels-and-Localization]] | [[Astrolabe and Search|Astrolabe-and-Search]] | [[Testing|Testing-and-Qualification]] |
-| [[Catho|Kristal-Catho]] | [[Ecosystem and Responsibilities|Ecosystem-and-Responsibilities]] | [[Testing and Qualification|Testing-and-Qualification]] |
-| [[FAQ|FAQ]] | [[Security|Security-and-Privacy]] | [[History|History-and-Migration]] |
+| [[Architecture|Architecture]] | [[Configuration|Configuration]] | [[Testing|Testing-and-Qualification]] |
+| [[Kristal Readers|Kristal-Readers]] | [[Local v11|Local-V11-Reader]] | [[Security|Security-and-Privacy]] |
+| [[Contracts and Versions|Contracts-and-Versions]] | [[API|API]] | [[Sources and Status|Sources-and-Status]] |
+| [[Perspectives and Renderers|Perspectives-and-Renderers]] | [[Manager and Discovery|Manager-and-Discovery]] | [[History|History-and-Migration]] |
 
-Detailed decisions and contracts remain in the repository's `docs/`, `contracts/`, and `server/` folders. This wiki is a **navigation guide**, not a replacement for the authoritative standards or source schemas.
+The repository's `docs/`, `contracts/`, implementation and tests take precedence over this introductory wiki. Nothing here grants permission to publish or modify a Kristal.

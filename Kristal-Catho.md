@@ -50,3 +50,28 @@ In tests using the October 17 semantic-display patch with Catho, the derived gra
 For labels like `academicien_sur_liste_publiee`, Konstellation uses **« Source attestant une inscription sur une liste d’académiciens »**. This is deliberately a source-oriented label, not an assertion that Manager or the viewer has established the person's membership. The same caution applies to saintliness and other historical claims.
 
 See [[Troubleshooting|Troubleshooting]], [[Semantic Labels and Localization|Semantic-Labels-and-Localization]], and [[Manager and Discovery|Manager-and-Discovery]].
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Local Catho reader profile; no public disclosure implied.
+
+### Diagnostic
+
+L’ancien lecteur local construisait en premier `v9_state`, puis `v9_artifact`
+(et un seul type générique `v9_node`). L’Explorer choisissait le premier type,
+d’où la page « V9 state » avec un seul élément. Il déclarait également
+`synthetic: true`, donnant un avertissement de corpus de démonstration
+inexact pour le véritable Kristal Catho.
+
+### Validation disponible
+
+- 9 tests `tests/kristal-local-v10.test.mjs` : réussis.
+- Test direct sur le Catho mis à jour : 4 527 entités, 13 217 assertions,
+  668 personnes; toutes les relations de la projection typée correspondent
+  aux domaines et plages déclarés.
+- `scripts/check-svelte-structure.mjs` : aucun problème.
+- `scripts/check-frontend-security.mjs` : aucun problème.
+- La construction Astro, le comportement navigateur et les tests e2e Windows
+  doivent être validés sur l’environnement Node.js >= 24.15 avec dépendances.
+
+Source du dépôt : `docs/35-parcours-locaux-catho.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

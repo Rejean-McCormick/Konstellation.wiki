@@ -1,5 +1,28 @@
 # Kristal Readers and Adapter Selection
 
+## Native private v11 reader
+
+> Source: `docs/34-v11-local-reader.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+<!-- koa-c1-docs-20261207:begin -->
+> **Actualisation opérationnelle — 7 décembre 2026 :** L’explorateur historique prend en charge la lecture native privée v11, MESH paginé et le passage par références déclarées.  
+> **Point d’entrée actuel :** Guide d’utilisation pour les humains et les IA (`docs/ai/USAGE_C1.md`) — commandes, interfaces, choix du périmètre, preuves et limites. Lire ce guide avant de suivre une procédure ancienne. Les états datés, anciens bilans et consignes de reprise ci-dessous restent des archives lorsqu’ils décrivent une situation antérieure ; les contrats, pins, verrous et preuves propriétaires restent applicables. Cette actualisation ne confère aucune qualification indépendante ni autorisation de publication.
+<!-- koa-c1-docs-20261207:end -->
+
+# Optional Framework v11 local reader (Konstellation `1.0.0-rc.2`)
+
+### Preserved invariants
+
+- Internal semantic IDs KQ/KP/KA/KS remain distinct from accepted external Wikidata `Q…`/`P…` exact matches.
+- Display labels and localization fallback do not certify assertions or add semantic facts.
+- Framework and source media remain outside Konstellation; source bytes are not rewritten.
+- v6, v10, Catho, Kompiler and the existing Explorer remain separate and unchanged.
+- No implicit C1/C2 approval, hosted activation, or automatic dataset authorization.
+
+## Optional Framework v11 reader — isolated path
+
+An **additional experimental reader** exists in the October 27 source (`server/integrations/kristal-v11.mjs`, `src/components/V11Reader.svelte`). It uses the external Integration Pack `0.3.0-alpha.1` and exactly pinned Framework `11.0.0-draft.4`. The private `KONSTELLATION_V11_CONFIG` enables a standalone `/v11` UI and `/api/v11/*` routes for allowlisted datasets and principals. It does **not** convert legacy v6/v9/v10 data, implement per-assertion Reader Policy, or grant publication rights. See [[Framework v11 local reader|Local-V11-Reader]].
+
 ## Local v10 reader
 
 The **`kristal-local-catalog-v10`** adapter discovers immediate subdirectories under the authorized root and calls `kristal-local-v10` for the chosen Kristal. The reader checks the presence and structure of local state; it can work **without a domain projection** by showing the topology of declared members.

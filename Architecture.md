@@ -1,5 +1,24 @@
 # Konstellation Architecture
 
+## Current native v11 path (private C1)
+
+The historical `/` shell is the main explorer for both established readers and the private native v11 path. The optional `/v11` surface remains diagnostic; do not duplicate the application. C1 selects a dataset ID and locale from the authorized catalog, obtains a bound bootstrap context and reads neighbors/qualifiers/sources without mutating the canonical graph.
+
+```text
+Private configuration + validated upstream pins
+  -> authorized dataset catalog /api/kristals
+  -> /api/bootstrap (dataset + locale header)
+  -> context-bound /api/constellation (focus, lens, page)
+  -> declared references -> destination bootstrap + reference check
+  -> destination read, still non-authoritative
+```
+
+MESH is browsed through paginated neighborhoods and inventory search, not by transmitting the full graph. `V11_PAGED_REQUIRED` refuses unbounded reading. The older v9/v10 discovery and preview documentation remains valid for those separate paths. diK decision-profile `/0.2` is documented design only: even a single/pinned derived view is not active canonical revision selection.
+
+The 7 December local guide reports 37 targeted tests and build, plus four language contract tests. This is historical local evidence, not a newly executed test or release gate. See [C1 Private V11 Explorer](C1-Private-V11-Explorer).
+
+**Source basis (7 December snapshot):** `Konstellation/docs/ai/USAGE_C1.md`; `Konstellation/docs/DIK_FEDERATION_V02_BOUNDARY.md`; `Konstellation/server/index.mjs`; `Konstellation/tests/c1-mesh-explorer-engine.test.mjs`. Source inspection only; no fresh test run.
+
 ## Functional boundaries
 
 ```text
@@ -28,6 +47,17 @@
 ```
 
 A reader can expose **relationships and facets** without gaining authority over canonical files. A navigation plan expresses *how to view* content, not *what is true*.
+
+## Distinct Framework v11 preview
+
+```text
+Explicit, private v11 config and local allowlist
+    -> exact-pinned Framework v11 + Integration Pack Python validation
+    -> validated derived v11 envelope
+    -> /api/v11/* -> isolated /v11 UI
+```
+
+This **does not traverse** the traditional v6/v10 Reader Policy, navigation plan or renderer pipeline, and therefore must **never** be described as offering per-assertion read-policy protection. It is local-only and authorizes **complete configured datasets** to explicitly allowed principals. See [[Framework v11 local reader|Local-V11-Reader]].
 
 ## Repository layout
 

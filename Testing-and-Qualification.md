@@ -1,5 +1,36 @@
 # Testing, Validation, and Qualification
 
+## Independent snapshot check — V11
+
+Ten C1 Node test files were attempted on 2026-12-08: 36 passes, two file-level failures during module loading because `hyparquet` is unavailable. The successful subset includes private external display, mesh pages, cross-Kristal references, projection and navigation checks; a browser, real private datasets and full host engine were not exercised. The two blocked engine files cannot be counted as passing tests.
+
+## Local reader audit and limits (source FR)
+
+> Source: `docs/52-lecture-utilisateur-et-audit.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Audit automatique local
+
+Avec le serveur local démarré, lancer depuis le dépôt :
+
+```powershell
+$Out = Join-Path (Get-Location).Path ('artifacts\audit-kristals-' + (Get-Date -Format yyyyMMdd_HHmmss))
+node scripts/audit-kristals.mjs --catalogue-prive --out $Out
+python scripts/koreograph-visite-layout.py --catalogue-prive --audit (Join-Path $Out 'audit.json') --headless --sans-pause --familles 1 --max-kristals 6 --tempo 0.5
+```
+
+L'audit interroge toutes les entrées du catalogue autorisé, sans lire les entrées indisponibles. Pour chaque lecteur accessible, il utilise la politique par défaut. Les vues non techniques sont échantillonnées sur trois perspectives au maximum, une page et un focus par perspective. Les réponses sont validées par les contrats existants; les voisins d'entité doivent appartenir à la vue visible. Une erreur reste une erreur d'observation. Une vue vide ou une absence de voisin dans cet échantillon ne prouve pas une absence canonique.
+
+- `structure-technique` : le lecteur expose une topologie explicitement technique.
+- `navigation-observee` : au moins un voisin d'entité non technique est observé dans l'échantillon.
+- `entites-observees` : des lignes sont lisibles, sans voisin non technique observé.
+- Autres états : limites, absence de résultat visible, lecteur indisponible, observation synthétique ou erreur. Ils ne sont pas promus automatiquement en succès.
+
+Le rapport `audit.json` reste local (identifiants de lecteurs et perspectives). `audit-partage.json` retire ces identifiants, mais conserve les noms de Kristals et les mesures; vérifier sa diffusion. Les captures contiennent les connaissances affichées. Aucun fichier canonique, aucune configuration de lecteur, aucune politique et aucune publication ne sont modifiés. La visite utilise le rapport pour privilégier des lecteurs ayant fourni des résultats, et vérifie aussi une vue technique lorsqu'elle existe. Une famille spécialisée absente n'est pas inventée.
+
+### Limite de livraison
+
+Dans le snapshot `11271813`, la configuration du catalogue ne déclare un modèle `node-edge-json/1` que pour `A-Kristal-Catho`. L'audit sur le serveur réel est nécessaire pour confirmer la couverture. Ouvrir un autre domaine n'implique pas la disponibilité de ses assertions sémantiques. Les modèles de lecture supplémentaires doivent être explicitement configurés, reconstruisibles et vérifiés selon les contrats du propriétaire. Ce correctif ergonomique ne réalise aucune migration automatique des 127 Kristals. La version officielle reste `1.0.0-rc.2` jusqu'aux gates de livraison existants.
+
 ## Available repository checks
 
 With a compatible Node.js installation and installed dependencies:
@@ -48,6 +79,18 @@ The accompanying local change report (`RAPPORT_Konstellation_presentation_semant
 | Catho `P138` presentation | 2 edges labelled **« Nommé d’après »** |
 
 These results are **recorded test evidence from that patch**, not new executions performed by this wiki update. **A full Astro/Svelte build and Windows-browser E2E test were not executed in that report.** Regression tests should include `aquin` versus `Joaquín`, duplicate-title diversity without identity merging, raw-code fallback, facet visibility, and preservation of original predicates and provenance.
+
+## October 27 isolated v11 reader evidence
+
+The source includes `tests/kristal-v11-reader.test.mjs` with envelope validation, refusal behavior and an **optional** exact-pinned external Framework + Integration Pack integration test. The dated `docs/VALIDATION_V11_LOCAL_PREVIEW_2026-10-27.md` records 6/6 targeted checks with external checkouts, 29/29 navigation/security regression checks, 62 Python validation checks, and successful static frontend/doc checks **in that earlier environment**. These are recorded claims, not a full re-run for this wiki edition.
+
+To run the targeted test:
+
+```bash
+node --test tests/kristal-v11-reader.test.mjs
+```
+
+The real Framework/Pack integration test is **skipped** without `KRISTAL_FRAMEWORK_ROOT` and `KRISTAL_INTEGRATION_PACK_ROOT`; the ZIP in this task does not contain those external sources. Its supplied snapshot also omits `package-lock.json`, so the documented `npm ci`, full Astro/Svelte build, Playwright and release checks are not established. See [[Framework v11 local reader|Local-V11-Reader]].
 
 ## Releasing 1.0
 

@@ -13,6 +13,8 @@ node --version
 npm --version
 ```
 
+The current `package.json` declares Node.js **>=24.15.0** and Volta pins **24.22.3**. Verify this before starting the server.
+
 4. Run `Konstellation.cmd` from Windows Explorer. Expected console output indicates **neutral selection in My Kristals** and the reader configuration file.
 5. Open `http://127.0.0.1:4321`; keep the console window open during the session.
 
@@ -35,6 +37,12 @@ npm start
 Keep **`Konstellation.cmd`** for everyday use. Archive older `Ouvrir_Kristal_Catho_v10.cmd`, `Ouvrir_Theophile_demo.cmd`, `Launch_My_Kristals.cmd`, and `Konstellation_Launcher.cmd`. `Test_Konstellation.cmd` and `Update_Biblical_Corpus.cmd` are development/maintenance utilities, not primary launchers.
 
 If included, `tools/maintenance/Ranger_anciens_lanceurs.cmd` provides **reversible cleanup with confirmation**. Delete nothing until the neutral launcher works. Never use a launcher-cleanup script to remove a Kristal's `canon/`, `state/`, or `derived/` directories.
+
+## Snapshot dependency and v11 notes
+
+This source snapshot contains **no `package-lock.json`**. Therefore the manual `npm ci` block is conditional on obtaining the exact verified and committed lockfile for the same `package.json`. The normal `Konstellation.cmd` launcher runs `npm install` if dependencies are absent; that can create/update a lockfile, **but it is not an approved release lockfile**.
+
+The optional Framework v11 preview is separate from neutral startup. Configure the private `KONSTELLATION_V11_CONFIG` file and its pin-verified external Framework/Integration Pack, then open `/v11`. It requires Python 3.11+ with `jsonschema`, and is strictly local-only. See [[Local v11 reader|Local-V11-Reader]].
 
 ## Networking
 

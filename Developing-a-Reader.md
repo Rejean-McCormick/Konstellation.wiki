@@ -1,5 +1,33 @@
 # Developing or Extending a Kristal Reader
 
+## Private reader routes and qualification
+
+> Source: `docs/34-v11-local-reader.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Routes (read scope plus local allowlist required)
+
+| Method | Endpoint | Purpose |
+| --- | --- | --- |
+| GET | `/api/v11/catalog` | Dataset IDs, titles and allowed locale names; omits private paths |
+| GET | `/api/v11/view?dataset=framework-demo&locale=fr-CA` | Validated, derived v11 dataset view; includes source SHA references and lexical coverage |
+| GET | `/api/v11/neighborhood?dataset=framework-demo&locale=fr-CA&id=KQ1001` | An entity's neighborhood with KQ/KP/KA/KS references |
+
+Routes return `404` when the reader is not configured or a dataset/locale/entity is unavailable; a principal outside the explicit local allowlist receives `403`. Bad Python validation responses do not reveal private subprocess details. Source files are revalidated/read on requests and remain unchanged. These APIs are **not equivalent to the v6/v10 Reader Policy APIs**.
+
+### Verification and limits
+
+```bash
+node --test tests/kristal-v11-reader.test.mjs
+python tools/validate.py
+node scripts/check-svelte-structure.mjs
+node scripts/check-frontend-security.mjs
+node scripts/check-docs.mjs
+```
+
+The test `tests/kristal-v11-reader.test.mjs` has an optional real-external-repos case. Set `KRISTAL_FRAMEWORK_ROOT` and `KRISTAL_INTEGRATION_PACK_ROOT` to **matching pinned checkouts**, optionally `KRISTAL_PYTHON`, to enable it. Without them, that test is explicitly **skipped**, not passed.
+
+The dated v11 local validation report (`docs/VALIDATION_V11_LOCAL_PREVIEW_2026-10-27.md`) records successful targeted checks with external checkouts, but the original environment had Node 22.16.0 and lacked the release lockfile, installed npm dependencies, a full Astro/Playwright build and production authorization/scale tests. The source archive alone cannot revalidate the external pin set. Final `1.0.0` qualification has **not** been established.
+
 ## When is a new reader needed?
 
 If a workspace contains a v9 state but no known semantic representation, Konstellation can expose its technical topology. A **specialized reader** is useful when a specific logical type needs lossless interpretation (multiplex graphs, epistemic corpora, procedures, ASTs, and so on). Avoid a branch such as `if (corpus === "Catho")` for capabilities that should be generic.

@@ -1,5 +1,7 @@
 # Quick Start
 
+> **December 7, 2026 update:** December 7: 1.0.0-rc.2 now supports private native v11 exploration in the historical main UI, paged MESH and declared cross-Kristal references. No final/public qualification. See [C1 Private V11 Explorer](C1-Private-V11-Explorer). Dated evidence below retains its original scope.
+
 ## Goal
 
 Use **one launcher**, select a Kristal in the interface, and explore its knowledge without changing its files.
@@ -21,6 +23,12 @@ Use **one launcher**, select a Kristal in the interface, and explore its knowled
 6. In **My Kristals**, choose an available entry and click **Open in Explorer**.
 
 Neutral mode must not load Théophile or Catho implicitly. The interface waits for the user's choice.
+
+## Optional Framework v11 path
+
+The separate `/v11` page **does not use the My Kristals selector**. It appears only when `KONSTELLATION_V11_CONFIG` references an explicitly authorized private configuration with pinned external Framework and Integration Pack sources. See [[Framework v11 local reader|Local-V11-Reader]].
+
+**Dependency note:** this snapshot has no `package-lock.json`. `Konstellation.cmd` runs `npm install` when `node_modules` is missing, which is acceptable only as a development setup, not evidence of a reproducible qualified release. `npm ci` requires restoring the matching committed lockfile first.
 
 ## Example directory layout
 

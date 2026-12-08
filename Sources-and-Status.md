@@ -1,40 +1,36 @@
-# Sources, Traceability, and Wiki Status
+# Sources, Traceability and Editorial Status
 
-## Source material consulted
+> **December 7, 2026 update:** December 7: 1.0.0-rc.2 now supports private native v11 exploration in the historical main UI, paged MESH and declared cross-Kristal references. No final/public qualification. See [C1 Private V11 Explorer](C1-Private-V11-Explorer). Dated evidence below retains its original scope.
 
-This edition was prepared from archives **provided in the conversation** and their local source code:
+**Wiki edition: October 27, 2026 (English).** This edition was checked against the **user-supplied `Konstellation_Code_snapshot(4).zip`**, containing `package.json`, application/server source, contracts, tests, configuration and repository `docs/`. The pre-existing local wiki came from `KOA_DOCS.zip`, `repos/Konstellation/wiki/voisin-Konstellation.wiki/`.
 
-| Archive / repository | Role in this wiki |
+## Current authoritative source hierarchy
+
+1. **Source implementation and tests:** `server/integrations/kristal-v11.mjs`, `server/integrations/kristal-v11-envelope.mjs`, `server/index.mjs`, `src/pages/v11.astro`, `src/components/V11Reader.svelte`, `tests/kristal-v11-reader.test.mjs`.
+2. **Explicit local configuration:** `config/v11-reader.local.example.json`, `config/local-catalog.json`, `config/active-reader.json`, `server/config.mjs`, `Konstellation.cmd`.
+3. **Project version and docs:** `package.json` (`1.0.0-rc.2`), `README.md`, `docs/README.md`, `docs/34-v11-local-reader.md`, `docs/VALIDATION_V11_LOCAL_PREVIEW_2026-10-27.md`, `docs/IMPLEMENTATION.md`, `docs/VALIDATION-v1.0-RC.md`.
+4. **Earlier v10 / semantic-display context:** `docs/33-kristal-v10-local-reader.md`, `docs/37-semantic-display-fr-2026-10-17.md`, `src/lib/semantic-display.mjs`, `server/integrations/kristal-local-v10.mjs`.
+
+## Precise confidence and boundaries
+
+| Claim | Evidence / qualification |
 | --- | --- |
-| `Konstellation_selecteur_Kristal_neutre.zip` | Neutral-selector baseline and initial reader behavior |
-| `znapshot_Konstellation_10171209.zip` | October 17 source snapshot used for the semantic-display patch |
-| `Konstellation_lecteur_v10_presentation_FR_2026-10-17.zip` | **Newest inspected code baseline** for French semantic-display behavior |
-| `RAPPORT_Konstellation_presentation_semantique_FR_2026-10-17.md` | Scoped patch changes, test evidence, and untested boundaries |
-| `znapshot_Konstellation_10160729.zip` | Earlier baseline and historical context |
-| `Kristal-Framework_Code_snapshot(1).zip` | `10.0.0-draft.3.2` contracts and architecture |
-| `Kristal_Manager_v10_alpha14_maj.zip` | Local operational checks and candidate contracts |
-| `Kristal-Authoring-Kit_Code_snapshot(2).zip` | Discovery, derivation generation, and checks |
-| `Arketype_Code_snapshot(1).zip` | Structure and usage-profile library |
-| `znapshot_interaction_kernel_10151705(2).zip` | Interaction boundary separation |
-| `Daat(2).zip` | Provided reference; **not modified** |
-| `A-Kristal-Catho_compatible_v10_lecture_locale.zip` | Local reading case and Catho derivations |
+| Application code version is RC2 | Directly read from current `package.json` |
+| Optional `/v11` UI and 3 API routes exist | Directly inspected in current Svelte/Astro/server source |
+| v11 pins a Framework draft.4 and Integration Pack alpha.1 | Declared in the current reader source and its dated repository validation report |
+| Exact external Framework/Pack sources are available in this task | **Not established**: those external checkouts were not supplied here |
+| New local v11 tests pass against actual external repositories here | **Not claimed**: optional test requires external checkouts |
+| Current ZIP includes a release lockfile | **No**: `package-lock.json` absent |
+| Full Node 24, Astro, Playwright and release qualification | **Not established** by this documentation edition or the dated validation report |
+| Remote GitHub wiki or Windows checkout updated | **No**: this is an offline file update package |
 
-## Priority source documents
-
-**Konstellation:** `docs/37-semantic-display-fr-2026-10-17.md`, `src/lib/semantic-display.mjs`, `tests/semantic-display.test.mjs`, `src/components/Astrolabe.svelte`, `src/components/Explorer.svelte`, `server/integrations/kristal-local-v10.mjs`, `README.md`, `package.json`, `docs/LOCAL_SELECTOR_2026-10-16.md`, `docs/33-kristal-v10-local-reader.md`, `docs/35-parcours-locaux-catho.md`, `docs/36-correctif-registre-relations-catho.md`, `docs/24-api-contracts.md`, `docs/19-security.md`, `docs/IMPLEMENTATION.md`, `docs/VALIDATION-v1.0-RC.md`, `server/integrations/`, `src/components/`, and `contracts/`.
-
-**Framework:** `docs/00_STATUS.md`, `docs/28_V10_ECOSYSTEM_ALIGNMENT.md`, `docs/29_READER_DISCOVERY_INTEGRATION.md`, `profiles/reader-discovery/README.md`.
-
-**Manager:** `docs/VALIDATION_MANAGER_ALPHA14.md`, `docs/V10_ALIGNMENT.md`, `docs/KONSTELLATION_INVENTORY.md`.
-
-**Arketype:** `arketype/docs/ECOSYSTEM_ALIGNMENT.md`, `arketype/docs/12_USAGE_PROFILES_AND_SCOPES.md`.
+The **earlier October 16–17 local reader and French semantic-display reports** remain historical evidence, not the most recent source baseline for the October 27 edition. Framework v10 `10.0.0-draft.3.2` applies to the traditional local v10 reading path; Framework v11 `11.0.0-draft.4` applies **only** to the separate pinned opt-in preview.
 
 ## Editorial rules
 
-- Distinguish **implemented**, **experimental**, **proposed**, and **qualified**.
-- A historical targeted test is not evidence of full qualification.
-- When discrepancies arise, **verified contracts and code** take precedence over this summary.
-- Do not copy private Kristal names, private paths, or credentials into a public wiki without review.
-- Code or standard changes require corresponding documentation and test updates.
+- Never describe `implemented`, `experimental`, `validated`, `qualified`, `published` and `authorized` as interchangeable states.
+- Do not infer live GitHub state, cross-repository compatibility, or external pin validation solely from this source ZIP.
+- Do not expose real private repository paths, dataset content, credentials or Manager inventories in a published wiki without explicit review.
+- Update current guides and status when verified source behavior changes; retain historical qualification reports as dated records.
 
-**Edition updated: October 17, 2026 (English wiki, semantic-display revision).** This package revises documentation only: no remote GitHub repository, Catho corpus, or Windows browser installation was modified. The October 17 implementation is **French-specific**, scoped, and experimental; no universal internationalization or semantic certification is claimed.
+See [[Contracts and Versions|Contracts-and-Versions]], [[Framework v11 Reader|Local-V11-Reader]], and [[Testing and Qualification|Testing-and-Qualification]].

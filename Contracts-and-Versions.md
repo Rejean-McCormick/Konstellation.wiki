@@ -1,5 +1,20 @@
 # Contracts, Versions, and Normative Status
 
+## Historical Kristal schema copies — V11 pin observation
+
+Four additional upstream files match the corresponding Framework sources byte for byte: v5 `reader-policy`, `runtime-pack-manifest`, `structured-epistemic-state`, and v6 `kristal-state`. This is historical reader contract parity, not a v11 migration or proof of execution. The independent comparison also found two exact SemantiK communication schema copies (see below).
+
+## Communication contract pin — verified against owner bytes (V11)
+
+The supplied Konstellation `contracts/upstream/communication_request.schema.json` and `communication_result.schema.json` match the corresponding SemantiK Architect `schemas/` files **byte for byte (2/2 SHA-256 matches)**. Both are version 1.0 communication schemas. This confirms the two declared schema copies, not the execution of a live realization service, validation of all payloads, language coverage, or a generic v11 ACL. Keep native semantic identity and derived communication separate; recheck the exact upstream files when updating a pin.
+
+## Snapshot contract reference
+
+[Contract shapes in the snapshot](Snapshot-Contract-Reference). Reader/navigation contracts; not a grant to access a private Kristal or write source data.
+
+**Snapshot references:** `contracts/query-spec.schema.json`, `contracts/result-set.schema.json`, `contracts/navigation-plan.schema.json`, `contracts/navigation-projection.schema.json`.
+
+
 | Component | Reference in the examined sources | Scope |
 | --- | --- | --- |
 | Konstellation | `1.0.0-rc.2` | Application release candidate; final qualification not achieved |
@@ -12,6 +27,17 @@
 | Manager alpha.14 | `kristal.manager-operational-assessment/0.2-candidate` | Local diagnosis, not a certificate |
 | Konstellation relation registry | Repository JSON Schema contract, version 0.2 | Domain limited to 10 types per definition |
 | NavigationPlan / projections | Repository 1.0 contracts | **Derived** rendering plans and projections |
+
+## Separate v11 preview (October 27 snapshot)
+
+| Component | Pin / version | Scope |
+| --- | --- | --- |
+| Framework v11 | `11.0.0-draft.4` | Exact-pinned external source for the optional local v11 view, **not** a supersession of the v10 reader's contract |
+| Kristal Integration Pack | `0.3.0-alpha.1` | External local Python integration, verified against a script SHA and a Framework pin manifest |
+| v11 reader configuration | `konstellation.v11-local-reader/0.1` | Explicit local dataset and principal allowlist; no per-assertion ACL |
+| v11 derived view | `kristal.integration.read-view/v11.0-draft.1` | Derived and noncanonical KQ/KP/KA/KS references with lexical coverage statuses |
+
+**Do not conflate** Framework v10's v9 semantic-state compatibility with Framework v11's separate pinned integration. The v11 preview does not run through the legacy QuerySpec/Reader Policy/NavigationPlan engine. See [[Framework v11 local reader|Local-V11-Reader]].
 
 ## Critical distinctions
 
