@@ -1,5 +1,9 @@
 # Semantic Labels and Localization
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** Manager verifies membership, state identity and pinned commits. Full reads declared native v11 graphs from exact Git blobs and reuses verified Light R3 observations for the 50 non-graph catalogue forms; no fabricated graph or canonical copy. The private ML6 route uses existing diK/R6 evidence and shared Light reading modules, preserving labels, evidence and marked English fallback; original source text remains available and no fabricated translation is permitted. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **December 7, 2026 update:** December 7: 1.0.0-rc.2 now supports private native v11 exploration in the historical main UI, paged MESH and declared cross-Kristal references. No final/public qualification. See [C1 Private V11 Explorer](C1-Private-V11-Explorer). Dated evidence below retains its original scope.
 
 > **Readably presented does not mean semantically verified.** This page documents the October 17, 2026 **French-display patch** to Konstellation; it is written in English to match this wiki.
@@ -37,7 +41,7 @@ The current implementation is in **`src/lib/semantic-display.mjs`**, used by the
 
 ## Localization boundary
 
-**This is not full multilingual support.** The dictionary currently targets French relation and status display. Wikidata work titles, source-language names, unknown properties, and domain-specific values may remain in English, Spanish, Latin, or as unresolved codes. There is no claim of a global locale switch or automatic translation of every Kristal.
+**Historical French-display patch, not full multilingual support.** The dictionary described here targeted French relation and status display; the current ML6 route is described in the dated checkpoint above. Wikidata work titles, source-language names, unknown properties, and domain-specific values may remain in English, Spanish, Latin, or as unresolved codes. There is no claim of a global locale switch or automatic translation of every Kristal.
 
 A trustworthy longer-term approach would rely on **versioned, source-backed localized labels** and clear language fallback, but that remains a **future direction**, not a feature certified in this patch. Arketype, Manager, and Discovery do not automatically authorize or validate a translation.
 

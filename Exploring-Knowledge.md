@@ -1,5 +1,9 @@
 # Exploring Knowledge
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** Manager verifies membership, state identity and pinned commits. Full reads declared native v11 graphs from exact Git blobs and reuses verified Light R3 observations for the 50 non-graph catalogue forms; no fabricated graph or canonical copy. The private ML6 route uses existing diK/R6 evidence and shared Light reading modules, preserving labels, evidence and marked English fallback; original source text remains available and no fabricated translation is permitted. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Native v11 navigation: context before reference
 
 For private C1, discover available datasets through `GET /api/kristals`, select an allowed locale, then obtain `GET /api/bootstrap` with `X-Konstellation-Kristal: <dataset>:<locale>`. A focus is a native entity ID observed in that context, not a Wikidata QID.

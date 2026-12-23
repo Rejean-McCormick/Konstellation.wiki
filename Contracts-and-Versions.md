@@ -1,5 +1,9 @@
 # Contracts, Versions, and Normative Status
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** Manager verifies membership, state identity and pinned commits. Full reads declared native v11 graphs from exact Git blobs and reuses verified Light R3 observations for the 50 non-graph catalogue forms; no fabricated graph or canonical copy. The 11 December KU1–KU9 private qualification records the earlier 20 semantic-Kristal inspector/search and gateway chain; its 43,974 notion occurrences are not the total current ML6 catalogue. Current ML6 does not imply a fresh semantic qualification. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Historical Kristal schema copies — V11 pin observation
 
 Four additional upstream files match the corresponding Framework sources byte for byte: v5 `reader-policy`, `runtime-pack-manifest`, `structured-epistemic-state`, and v6 `kristal-state`. This is historical reader contract parity, not a v11 migration or proof of execution. The independent comparison also found two exact SemantiK communication schema copies (see below).

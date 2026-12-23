@@ -1,5 +1,9 @@
 # Sources, Traceability and Editorial Status
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** Manager verifies membership, state identity and pinned commits. Full reads declared native v11 graphs from exact Git blobs and reuses verified Light R3 observations for the 50 non-graph catalogue forms; no fabricated graph or canonical copy. The 11 December KU1–KU9 private qualification records the earlier 20 semantic-Kristal inspector/search and gateway chain; its 43,974 notion occurrences are not the total current ML6 catalogue. Current ML6 does not imply a fresh semantic qualification. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **December 7, 2026 update:** December 7: 1.0.0-rc.2 now supports private native v11 exploration in the historical main UI, paged MESH and declared cross-Kristal references. No final/public qualification. See [C1 Private V11 Explorer](C1-Private-V11-Explorer). Dated evidence below retains its original scope.
 
 **Wiki edition: October 27, 2026 (English).** This edition was checked against the **user-supplied `Konstellation_Code_snapshot(4).zip`**, containing `package.json`, application/server source, contracts, tests, configuration and repository `docs/`. The pre-existing local wiki came from `KOA_DOCS.zip`, `repos/Konstellation/wiki/voisin-Konstellation.wiki/`.

@@ -1,5 +1,11 @@
 # Konstellation — Working Wiki
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The normal Full reader now uses the Manager current federation of 127 Kristals across 45 repositories, with six languages; C1’s historical bounded 20-dataset profile remains separate.
+>
+> **Version/scope: ** 1.0.0-rc.2 (current private ML6 reading; historical C1 separately). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **December 7, 2026 snapshot update.** December 7: 1.0.0-rc.2 now supports private native v11 exploration in the historical main UI, paged MESH and declared cross-Kristal references. No final/public qualification.
 
 - [C1 Private V11 Explorer](C1-Private-V11-Explorer)

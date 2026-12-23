@@ -1,5 +1,9 @@
 # Framework v11 — Optional Local Reader
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** Manager verifies membership, state identity and pinned commits. Full reads declared native v11 graphs from exact Git blobs and reuses verified Light R3 observations for the 50 non-graph catalogue forms; no fabricated graph or canonical copy. The separate C1 correction adds stable direct-neighbor paging and focus retention with optional neighborPage response; its explicit reader authorization and 20-dataset limit remain in that profile, not normal ML6. The two routes must not be conflated. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **December 7, 2026 update:** December 7: 1.0.0-rc.2 now supports private native v11 exploration in the historical main UI, paged MESH and declared cross-Kristal references. No final/public qualification. See [C1 Private V11 Explorer](C1-Private-V11-Explorer). Dated evidence below retains its original scope.
 
 **In Konstellation `1.0.0-rc.2` this is a separate, opt-in, local-only preview.** It does not upgrade the neutral v10 reader, migrate v9 or v10 states, or alter any Kristal canon. See repository `docs/34-v11-local-reader.md` for the detailed setup and `docs/VALIDATION_V11_LOCAL_PREVIEW_2026-10-27.md` for dated validation claims.

@@ -1,6 +1,10 @@
 # Konstellation Architecture
 
-## Current native v11 path (private C1)
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** Manager verifies membership, state identity and pinned commits. Full reads declared native v11 graphs from exact Git blobs and reuses verified Light R3 observations for the 50 non-graph catalogue forms; no fabricated graph or canonical copy. The separate C1 correction adds stable direct-neighbor paging and focus retention with optional neighborPage response; its explicit reader authorization and 20-dataset limit remain in that profile, not normal ML6. The two routes must not be conflated. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
+## Historical bounded native v11 path (private C1; separate from current ML6)
 
 The historical `/` shell is the main explorer for both established readers and the private native v11 path. The optional `/v11` surface remains diagnostic; do not duplicate the application. C1 selects a dataset ID and locale from the authorized catalog, obtains a bound bootstrap context and reads neighbors/qualifiers/sources without mutating the canonical graph.
 

@@ -1,5 +1,9 @@
 # Testing, Validation, and Qualification
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** Manager verifies membership, state identity and pinned commits. Full reads declared native v11 graphs from exact Git blobs and reuses verified Light R3 observations for the 50 non-graph catalogue forms; no fabricated graph or canonical copy. The 11 December KU1–KU9 private qualification records the earlier 20 semantic-Kristal inspector/search and gateway chain; its 43,974 notion occurrences are not the total current ML6 catalogue. Current ML6 does not imply a fresh semantic qualification. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Independent snapshot check — V11
 
 Ten C1 Node test files were attempted on 2026-12-08: 36 passes, two file-level failures during module loading because `hyparquet` is unavailable. The successful subset includes private external display, mesh pages, cross-Kristal references, projection and navigation checks; a browser, real private datasets and full host engine were not exercised. The two blocked engine files cannot be counted as passing tests.
